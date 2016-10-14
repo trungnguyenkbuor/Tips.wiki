@@ -1,0 +1,3 @@
+### CD Key:
+
+`YQ7XW-QPT6C-233QF-RRXC7-VF7TY`
